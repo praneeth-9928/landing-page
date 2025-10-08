@@ -1,0 +1,36 @@
+body{
+    background-image: url(e.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.java{
+    background-color: white;
+    height: 320px;
+    width: 350px;
+    position: absolute;
+    top:25%;
+    left:39%;
+    border-color: black;
+    border-style: solid;
+    border-width: 5px;
+}
+.I{
+    display: block;
+    height: 40px;
+    width: 300px;
+    border-color: black;
+    border-width: 2px;
+    border-radius: 5px;
+    font-size: larger;
+}
+p{
+    margin-left: 20px;
+}
+button{
+    height: 30px;
+            width: 100px;
+            margin-top: 50px;
+            color: white;
+            background-color: black;
+            margin-left: 50px;
+}

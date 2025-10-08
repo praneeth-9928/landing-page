@@ -1,0 +1,49 @@
+body{
+    background-image: url(aboutpic3.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+div{
+    background-color: white;
+    height: 420px;
+    width: 330px;
+    position: absolute;
+    top:25%;
+    left:39%;
+    border-color: black;
+    border-style: solid;
+    border-width: 5px;
+
+}
+.I{
+    display: block;
+    height: 40px;
+    width: 300px;
+    border-color: black;
+    border-width: 2px;
+    border-radius: 5px;
+    font-size: larger;
+}
+
+.hero{
+    padding: 5px;
+}
+.moon{
+    padding-top: 5px;
+}
+.sun{
+    height: 30px;
+    width: 150px;
+}
+a{
+    color: white;
+}
+a:hover{
+    color: cyan;
+}
+.A{
+    color: black;
+}
+.A:hover{
+    color: brown;
+}
